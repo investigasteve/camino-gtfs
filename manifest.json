@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-01 23:54 UTC",
+  "stand": "2026-12-03 05:04 UTC",
   "quelle": "App-Bestand (IONOS db/gtfs)",
   "dateien": {
     "alsa.zip": {
       "bytes": 7294342,
       "sha256": "03926356c9205122063687ccdb432473c7ea95e25e362557f992ab3684d18725",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/alsa.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2028-01-01",
       "von": "2025-01-01",
       "stand_geladen": "2026-11-04T02:23:49.643917Z",
@@ -16,7 +16,7 @@
       "bytes": 711417,
       "sha256": "48704a6e506a120b13a5e5935c1591dd496a37512807601295ba5f034a558c13",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/renfe.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2027-09-29",
       "von": "2026-11-30",
       "stand_geladen": "2026-11-26T02:20:04.552433Z",
@@ -26,7 +26,7 @@
       "bytes": 2231287,
       "sha256": "621ff06703ff0797e3c184ac478108147a4335ed411b4a5fe2003f5af28409ba",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-interurbano.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-01T16:27:21.345339Z",
@@ -36,7 +36,7 @@
       "bytes": 576928,
       "sha256": "c164a254a35cd3fc9a40b51545aee3da23780e35af0afceff412dadbcde88621",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-metropolitano.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-01T16:27:24.503083Z",
@@ -46,7 +46,7 @@
       "bytes": 330710,
       "sha256": "0935323789731ded18741b17b8ed3c02a00172b51dd272768be4af5fcdded6c2",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-rural.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2027-12-31",
       "von": "1970-01-01",
       "stand_geladen": "2026-12-01T16:27:25.708897Z",
@@ -56,16 +56,16 @@
       "bytes": 149795631,
       "sha256": "301d5e3f279e5c70d21c48846c3dd1610b143596e48f45f67aca0fc96b645291",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/xunta.zip",
-      "geprueft": "2026-12-01 23:54 UTC",
+      "geprueft": "2026-12-03 05:04 UTC",
       "bis": "2026-12-22",
       "von": "2026-11-27",
       "stand_geladen": "2026-11-27T16:25:15.590636Z",
       "geladen_am": 1796057857
     },
     "aecfa-fluege.zip": {
-      "geprueft": "2026-12-01 23:54 UTC",
-      "bis": "2027-01-26",
-      "von": "2026-12-01",
+      "geprueft": "2026-12-03 05:04 UTC",
+      "bis": "2027-01-27",
+      "von": "2026-12-02",
       "bytes": 3166655,
       "sha256": "d1a1daa760070972404cae82a64d5950d4c1a0ba54e5e3840affc7054b88bc78",
       "stand_geladen": "2026-11-05T06:26:34.028251Z",
@@ -74,6 +74,7 @@
     }
   },
   "protokoll": [
+    "2026-12-03 05:04 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-01 23:54 UTC  rioja-rural.zip: neuer Stand 2026-12-01, gültig bis 2027-12-31, 0.3 MB veröffentlicht.",
     "2026-12-01 23:54 UTC  rioja-metropolitano.zip: neuer Stand 2026-12-01, gültig bis 2027-12-31, 0.6 MB veröffentlicht.",
     "2026-12-01 23:54 UTC  rioja-interurbano.zip: neuer Stand 2026-12-01, gültig bis 2027-12-31, 2.1 MB veröffentlicht.",
@@ -102,7 +103,6 @@
     "2026-11-13 13:08 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-11-12 13:47 UTC  renfe.zip: neuer Stand 2026-11-12, gültig bis 2027-09-29, 0.7 MB veröffentlicht.",
     "2026-11-11 12:44 UTC  xunta.zip: neuer Stand 2026-11-06, gültig bis 2026-12-01, 142.1 MB veröffentlicht.",
-    "2026-11-10 13:29 UTC  Geprüft: alle Dateien sind aktuell.",
-    "2026-11-09 13:56 UTC  Geprüft: alle Dateien sind aktuell."
+    "2026-11-10 13:29 UTC  Geprüft: alle Dateien sind aktuell."
   ]
 }

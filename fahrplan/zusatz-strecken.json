@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-09",
  "gueltig_bis": "2026-12-29",
  "quelle": "NAP Xunta de Galicia (Transporte Público de Galicia)",
  "strecken": {
@@ -41,7 +41,6 @@
    "mo-fr": [
     "8:45-10:00|Monbus",
     "9:00-11:16|Monbus",
-    "9:00-11:18|Monbus",
     "9:00-11:35|Monbus",
     "9:30-11:46|Monbus",
     "10:00-12:58|Monbus",
@@ -70,7 +69,6 @@
    "mo-fr": [
     "7:10-9:10|Arriva",
     "8:00-10:00|Arriva",
-    "9:55-11:55|Arriva",
     "11:00-13:00|Arriva",
     "13:49-15:45|Arriva",
     "16:34-18:30|Arriva",
@@ -89,7 +87,6 @@
   "CF": {
    "mo-fr": [
     "8:15-10:15|Arriva",
-    "9:15-11:15|Arriva",
     "11:45-13:41|Arriva",
     "14:00-16:00|Arriva",
     "16:45-18:45|Arriva",
@@ -155,7 +152,6 @@
   "MS": {
    "mo-fr": [
     "6:15-8:00|Monbus",
-    "11:00-12:45|Monbus",
     "14:15-17:18|Monbus",
     "15:15-17:00|Monbus",
     "16:00-17:45|Monbus",
@@ -180,7 +176,6 @@
   },
   "SM": {
    "mo-fr": [
-    "9:00-10:45|Monbus",
     "9:00-12:03|Monbus",
     "9:30-12:33|Monbus",
     "11:05-12:50|Monbus",

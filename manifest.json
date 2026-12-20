@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-19 10:47 UTC",
+  "stand": "2026-12-20 10:51 UTC",
   "quelle": "App-Bestand (IONOS db/gtfs)",
   "dateien": {
     "alsa.zip": {
       "bytes": 7307292,
       "sha256": "96fb8c30bf766a644e153119166d145337d8094ebdef03fcb5a7fca57b86523a",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/alsa.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2028-01-01",
       "von": "2025-01-01",
       "stand_geladen": "2026-12-03T11:32:39.534467Z",
@@ -16,7 +16,7 @@
       "bytes": 656694,
       "sha256": "7f371ab7dcdb7d2757268112fff73e589136d0b00c78d11ddb1355e12b9a8b7a",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/renfe.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2027-09-29",
       "von": "2026-12-18",
       "stand_geladen": "2026-12-14T14:27:10.981735Z",
@@ -26,7 +26,7 @@
       "bytes": 2231287,
       "sha256": "621ff06703ff0797e3c184ac478108147a4335ed411b4a5fe2003f5af28409ba",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-interurbano.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-01T16:27:21.345339Z",
@@ -36,7 +36,7 @@
       "bytes": 576928,
       "sha256": "c164a254a35cd3fc9a40b51545aee3da23780e35af0afceff412dadbcde88621",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-metropolitano.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-01T16:27:24.503083Z",
@@ -46,26 +46,26 @@
       "bytes": 330710,
       "sha256": "0935323789731ded18741b17b8ed3c02a00172b51dd272768be4af5fcdded6c2",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-rural.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2027-12-31",
       "von": "1970-01-01",
       "stand_geladen": "2026-12-01T16:27:25.708897Z",
       "geladen_am": 1796169297
     },
     "xunta.zip": {
-      "bytes": 140907686,
-      "sha256": "3c324ab72dcd5abba709cf2304aef71343c966fe435a967d6870e092cdc97cff",
+      "bytes": 138543105,
+      "sha256": "f67b35ce3a2ca4eef6023a62b9187743c9873c245b75f5fa615b2a4e998b61c7",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/xunta.zip",
-      "geprueft": "2026-12-19 10:47 UTC",
+      "geprueft": "2026-12-20 10:51 UTC",
       "bis": "2027-01-12",
       "von": "2026-12-18",
-      "stand_geladen": "2026-12-13T18:21:45.821355Z",
-      "geladen_am": 1797191915
+      "stand_geladen": "2026-12-18T10:35:48.383906Z",
+      "geladen_am": 1797763913
     },
     "aecfa-fluege.zip": {
-      "geprueft": "2026-12-19 10:47 UTC",
-      "bis": "2027-02-13",
-      "von": "2026-12-19",
+      "geprueft": "2026-12-20 10:51 UTC",
+      "bis": "2027-02-14",
+      "von": "2026-12-20",
       "bytes": 3937833,
       "sha256": "3716632e78a8c2b6d51442067baf52749148a1217d4c7e5fbfe49f280cda50e0",
       "stand_geladen": "2026-12-02T06:26:40.958086Z",
@@ -74,6 +74,7 @@
     }
   },
   "protokoll": [
+    "2026-12-20 10:51 UTC  xunta.zip: neuer Stand 2026-12-18, gültig bis 2027-01-12, 132.1 MB veröffentlicht.",
     "2026-12-19 10:47 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-19 00:29 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-18 11:21 UTC  Geprüft: alle Dateien sind aktuell.",
@@ -102,7 +103,6 @@
     "2026-11-28 14:14 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-11-28 03:19 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-11-27 15:07 UTC  Geprüft: alle Dateien sind aktuell.",
-    "2026-11-26 15:20 UTC  renfe.zip: neuer Stand 2026-11-26, gültig bis 2027-09-29, 0.7 MB veröffentlicht.",
-    "2026-11-25 15:38 UTC  Geprüft: alle Dateien sind aktuell."
+    "2026-11-26 15:20 UTC  renfe.zip: neuer Stand 2026-11-26, gültig bis 2027-09-29, 0.7 MB veröffentlicht."
   ]
 }

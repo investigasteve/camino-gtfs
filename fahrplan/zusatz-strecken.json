@@ -1,18 +1,15 @@
 {
- "stand": "2026-12-20",
+ "stand": "2026-12-26",
  "gueltig_bis": "2027-01-12",
  "quelle": "NAP Xunta de Galicia (Transporte Público de Galicia)",
  "strecken": {
   "FS": {
    "mo-fr": [
     "8:45-10:00|Monbus",
-    "9:45-12:41|Monbus",
     "10:15-13:11|Monbus",
     "11:45-14:28|Monbus",
-    "11:45-14:39|Monbus",
     "14:50-17:18|Monbus",
     "16:35-19:03|Monbus",
-    "16:45-19:03|Monbus",
     "16:45-19:25|Monbus",
     "17:35-20:03|Monbus",
     "18:45-21:39|Monbus"
@@ -44,9 +41,7 @@
     "9:00-11:35|Monbus",
     "9:30-11:46|Monbus",
     "10:00-12:58|Monbus",
-    "12:00-14:54|Monbus",
     "13:00-15:40|Monbus",
-    "18:15-21:09|Monbus",
     "18:30-21:10|Monbus"
    ],
    "sa": [

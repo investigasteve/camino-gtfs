@@ -1,13 +1,13 @@
 {
-  "stand": "2027-01-02 01:58 UTC",
+  "stand": "2027-01-02 12:16 UTC",
   "quelle": "App-Bestand (IONOS db/gtfs)",
   "dateien": {
     "alsa.zip": {
       "bytes": 7307292,
       "sha256": "96fb8c30bf766a644e153119166d145337d8094ebdef03fcb5a7fca57b86523a",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/alsa.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
-      "bis": "2027-02-01",
+      "geprueft": "2027-01-02 12:16 UTC",
+      "bis": "2027-02-02",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-03T11:32:39.534467Z",
       "geladen_am": 1796439261
@@ -16,9 +16,9 @@
       "bytes": 514847,
       "sha256": "26afd006edcfbee7e32c07429312a2109ddb106e5ef6f34ecc0044711f676e9c",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/renfe.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
+      "geprueft": "2027-01-02 12:16 UTC",
       "bis": "2027-09-29",
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "stand_geladen": "2026-12-29T02:20:08.748494Z",
       "geladen_am": 1798551252
     },
@@ -26,7 +26,7 @@
       "bytes": 2231287,
       "sha256": "621ff06703ff0797e3c184ac478108147a4335ed411b4a5fe2003f5af28409ba",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-interurbano.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
+      "geprueft": "2027-01-02 12:16 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-01T16:27:21.345339Z",
@@ -36,7 +36,7 @@
       "bytes": 643253,
       "sha256": "a92cc126482a067e85f46c76604d7e6807001e13d42b3ad275350a9c1727fce0",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-metropolitano.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
+      "geprueft": "2027-01-02 12:16 UTC",
       "bis": "2027-12-31",
       "von": "2026-01-01",
       "stand_geladen": "2026-12-28T10:24:21.902432Z",
@@ -46,7 +46,7 @@
       "bytes": 330710,
       "sha256": "0935323789731ded18741b17b8ed3c02a00172b51dd272768be4af5fcdded6c2",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/rioja-rural.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
+      "geprueft": "2027-01-02 12:16 UTC",
       "bis": "2027-12-31",
       "von": "1970-01-01",
       "stand_geladen": "2026-12-01T16:27:25.708897Z",
@@ -56,16 +56,16 @@
       "bytes": 124473410,
       "sha256": "667daba5682407b10edc6d3b027d2775c0f8d4524aa69e0064d155cad50001de",
       "url": "https://github.com/investigasteve/camino-gtfs/releases/download/latest/xunta.zip",
-      "geprueft": "2027-01-02 01:58 UTC",
+      "geprueft": "2027-01-02 12:16 UTC",
       "bis": "2027-01-26",
       "von": "2027-01-01",
       "stand_geladen": "2027-01-01T16:21:44.965119Z",
       "geladen_am": 1798855136
     },
     "aecfa-fluege.zip": {
-      "geprueft": "2027-01-02 01:58 UTC",
-      "bis": "2027-02-26",
-      "von": "2027-01-01",
+      "geprueft": "2027-01-02 12:16 UTC",
+      "bis": "2027-02-27",
+      "von": "2027-01-02",
       "bytes": 3937833,
       "sha256": "3716632e78a8c2b6d51442067baf52749148a1217d4c7e5fbfe49f280cda50e0",
       "stand_geladen": "2026-12-02T06:26:40.958086Z",
@@ -74,6 +74,7 @@
     }
   },
   "protokoll": [
+    "2027-01-02 12:16 UTC  Geprüft: alle Dateien sind aktuell.",
     "2027-01-02 01:58 UTC  xunta.zip: neuer Stand 2027-01-01, gültig bis 2027-01-26, 118.7 MB veröffentlicht.",
     "2027-01-01 13:42 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-31 13:09 UTC  Geprüft: alle Dateien sind aktuell.",
@@ -102,7 +103,6 @@
     "2026-12-11 21:59 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-10 20:55 UTC  Geprüft: alle Dateien sind aktuell.",
     "2026-12-09 18:59 UTC  Geprüft: alle Dateien sind aktuell.",
-    "2026-12-08 16:45 UTC  Geprüft: alle Dateien sind aktuell.",
-    "2026-12-07 17:03 UTC  xunta.zip: neuer Stand 2026-12-04, gültig bis 2026-12-29, 141.3 MB veröffentlicht."
+    "2026-12-08 16:45 UTC  Geprüft: alle Dateien sind aktuell."
   ]
 }
